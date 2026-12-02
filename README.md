@@ -147,6 +147,12 @@ Development platforms or environments where AI features are becoming central to 
 *   **[Microsoft Azure AI Studio / GitHub Copilot Workspace (Evolving)](https://azure.microsoft.com/en-us/products/ai-studio/)** - Microsoft is heavily investing in AI across its developer tools and cloud platform, aiming for seamless integration from idea to code to cloud deployment, leveraging OpenAI models. Copilot Workspace represents a future vision of an AI-native development environment.
 *   **[JetBrains AI Assistant](https://www.jetbrains.com/ai/)** - JetBrains integrates AI features (code completion, chat, documentation generation, commit message generation) directly into its popular family of IDEs (IntelliJ IDEA, PyCharm, WebStorm, etc.), providing a familiar experience for existing users.
 
+## Sandboxes & Isolated Runtimes
+
+Tools that give coding agents an isolated machine or microVM to run in.
+
+*   **[Sandscale](https://sandscale.dev)** - Gives each coding agent (Claude Code, Codex, Cursor) its own Firecracker microVM, used over a remote MCP server, a REST API or a TypeScript SDK.
+
 ## Contributing
 
 This list is community-driven, and contributions are highly welcome! If you know of an awesome AI coding tool that isn't listed here, or if you have improvements for existing entries, please feel free to contribute.
